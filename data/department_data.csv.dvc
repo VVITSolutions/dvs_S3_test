@@ -1,0 +1,5 @@
+outs:
+- md5: 95be450afa364f040f7934f553c95d6a
+  size: 900
+  hash: md5
+  path: department_data.csv
