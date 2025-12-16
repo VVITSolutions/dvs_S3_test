@@ -10,10 +10,14 @@ This repository demonstrates **Data Version Control (DVC)** setup with **Amazon 
 ## Project Structure
 ```
 .
+
 ├── .dvc/                              # DVC internal files (committed to Git)
+
 ├── .gitignore
+
 ├── data/
 │   └── department_data.csv.dvc        # Small pointer file (tracks versions)
+
 └── data/department_data.csv           # Actual data file (ignored by Git, managed by DVC)
 ```
 
